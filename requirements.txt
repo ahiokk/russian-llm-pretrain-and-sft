@@ -1,0 +1,6 @@
+accelerate
+datasets
+jupyter
+tokenizers
+torch
+transformers
